@@ -1,10 +1,10 @@
 <div align="center">
 
-<sub>AKSHAY KUMAR JHA · MACHINE LEARNING + FULL-STACK DEVELOPER</sub>
+<sub>AKSHAY KUMAR JHA · AI ENGINEER</sub>
 
 <img src="./assets/header.svg" width="100%" alt="Akshay Kumar Jha, shown as an ASCII name and character with profile totals" />
 
-**Machine learning and full-stack developer** · web apps, and the pipelines that ship them
+**AI Engineer** · web apps, and the pipelines that ship them
 
 [GitHub](https://github.com/akshayykrjhaa) · [Repositories](https://github.com/akshayykrjhaa?tab=repositories)
 
