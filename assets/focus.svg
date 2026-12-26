@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 296" width="900" height="296" role="img" aria-label="Current focus: Machine learning PyTorch, TensorFlow, scikit-learn and OCR; Delivery pipelines Jenkins, Docker, Kubernetes, blue-green releases; Full-stack products Next.js, React, FastAPI, Flask and MongoDB">
+<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace}
+.spin{animation:spin 40s linear infinite}.back{animation:spin 60s linear infinite reverse}
+.flow{stroke-dasharray:5 9;animation:flow 3s linear infinite}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+.scan{animation:scan 7s ease-in-out infinite}
+.in{animation:in .6s ease-out backwards}
+.grow{animation:grow 1.2s ease-out backwards}
+.spin,.back,.grow{transform-box:fill-box;transform-origin:center}.grow{transform-origin:left}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes flow{to{stroke-dashoffset:-56}}
+@keyframes pulse{50%{opacity:.4}}
+@keyframes scan{50%{transform:translateY(270px)}}
+@keyframes in{from{opacity:0;transform:translateX(-10px)}}
+@keyframes grow{from{transform:scaleX(0)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#6b8cff" stroke-opacity=".07"/></pattern>
+<radialGradient id="glow"><stop stop-color="#2f6bff" stop-opacity=".32"/><stop offset="1" stop-color="#2f6bff" stop-opacity="0"/></radialGradient>
+<linearGradient id="aurora" gradientUnits="userSpaceOnUse" x1="36" y1="0" x2="864" y2="0"><stop stop-color="#5eead4"/><stop offset=".5" stop-color="#7aa2ff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="898" height="294" rx="22" fill="#070b16" stroke="#27345e"/>
+<rect x="1" y="1" width="898" height="294" rx="22" fill="url(#grid)"/>
+<text x="36" y="44" font-size="12" fill="#93a4cf" text-anchor="start" letter-spacing="2.5">CURRENT FOCUS</text><text x="36" y="78" font-size="25" fill="#f1f5ff" text-anchor="start" >Ideas taking shape</text><line x1="36" y1="104" x2="864" y2="104" stroke="#27345e" class="flow"/><text x="44" y="160" font-size="34" fill="url(#aurora)" text-anchor="start" >01</text><line x1="44" y1="180" x2="280" y2="180" stroke="#7aa2ff" stroke-opacity=".5"/><text x="44" y="214" font-size="17" fill="#f1f5ff" text-anchor="start" >Machine learning</text><text x="44" y="242" font-size="13.5" fill="#93a4cf" text-anchor="start" >PyTorch, TensorFlow,</text><text x="44" y="262" font-size="13.5" fill="#93a4cf" text-anchor="start" >scikit-learn and OCR</text><text x="326" y="160" font-size="34" fill="url(#aurora)" text-anchor="start" >02</text><line x1="326" y1="180" x2="562" y2="180" stroke="#7aa2ff" stroke-opacity=".5"/><text x="326" y="214" font-size="17" fill="#f1f5ff" text-anchor="start" >Delivery pipelines</text><text x="326" y="242" font-size="13.5" fill="#93a4cf" text-anchor="start" >Jenkins, Docker, Kubernetes,</text><text x="326" y="262" font-size="13.5" fill="#93a4cf" text-anchor="start" >blue-green releases</text><text x="608" y="160" font-size="34" fill="url(#aurora)" text-anchor="start" >03</text><line x1="608" y1="180" x2="844" y2="180" stroke="#7aa2ff" stroke-opacity=".5"/><text x="608" y="214" font-size="17" fill="#f1f5ff" text-anchor="start" >Full-stack products</text><text x="608" y="242" font-size="13.5" fill="#93a4cf" text-anchor="start" >Next.js, React, FastAPI,</text><text x="608" y="262" font-size="13.5" fill="#93a4cf" text-anchor="start" >Flask and MongoDB</text>
+</svg>

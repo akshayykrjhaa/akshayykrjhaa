@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 306" width="900" height="306" role="img" aria-label="Timeline: Apr 2026 Team Members; Aug 2026 Repo City; Nov 2026 CareQueue; Dec 2026 HealthGuard">
+<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace}
+.spin{animation:spin 40s linear infinite}.back{animation:spin 60s linear infinite reverse}
+.flow{stroke-dasharray:5 9;animation:flow 3s linear infinite}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+.scan{animation:scan 7s ease-in-out infinite}
+.in{animation:in .6s ease-out backwards}
+.grow{animation:grow 1.2s ease-out backwards}
+.spin,.back,.grow{transform-box:fill-box;transform-origin:center}.grow{transform-origin:left}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes flow{to{stroke-dashoffset:-56}}
+@keyframes pulse{50%{opacity:.4}}
+@keyframes scan{50%{transform:translateY(270px)}}
+@keyframes in{from{opacity:0;transform:translateX(-10px)}}
+@keyframes grow{from{transform:scaleX(0)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#6b8cff" stroke-opacity=".07"/></pattern>
+<radialGradient id="glow"><stop stop-color="#2f6bff" stop-opacity=".32"/><stop offset="1" stop-color="#2f6bff" stop-opacity="0"/></radialGradient>
+<linearGradient id="aurora" gradientUnits="userSpaceOnUse" x1="36" y1="0" x2="864" y2="0"><stop stop-color="#5eead4"/><stop offset=".5" stop-color="#7aa2ff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="898" height="304" rx="22" fill="#070b16" stroke="#27345e"/>
+<rect x="1" y="1" width="898" height="304" rx="22" fill="url(#grid)"/>
+<text x="36" y="44" font-size="12" fill="#93a4cf" text-anchor="start" letter-spacing="2.5">PROJECT LAUNCH SEQUENCE</text><text x="36" y="78" font-size="25" fill="#f1f5ff" text-anchor="start" >Where the work went next</text><line x1="36" y1="104" x2="864" y2="104" stroke="#27345e" class="flow"/><line x1="60" y1="196" x2="840" y2="196" stroke="#7aa2ff" class="flow"/><text x="135" y="150" font-size="13" fill="#7aa2ff" text-anchor="middle" >Apr 2026</text><circle cx="135" cy="196" r="25" fill="#070b16" stroke="#f1e05a"/><rect x="120" y="181" width="30" height="30" rx="7" fill="#f1e05a" fill-opacity=".2" stroke="#f1e05a"/><text x="135.0" y="200.0" font-size="12" fill="#f1f5ff" text-anchor="middle" font-weight="700">JS</text><text x="135" y="250" font-size="17" fill="#f1f5ff" text-anchor="middle" >Team Members</text><text x="135" y="273" font-size="13" fill="#93a4cf" text-anchor="middle" >Full MERN app</text><text x="345" y="150" font-size="13" fill="#7aa2ff" text-anchor="middle" >Aug 2026</text><circle cx="345" cy="196" r="25" fill="#070b16" stroke="#3178c6"/><rect x="330" y="181" width="30" height="30" rx="7" fill="#3178c6" fill-opacity=".2" stroke="#3178c6"/><text x="345.0" y="200.0" font-size="12" fill="#f1f5ff" text-anchor="middle" font-weight="700">TS</text><text x="345" y="250" font-size="17" fill="#f1f5ff" text-anchor="middle" >Repo City</text><text x="345" y="273" font-size="13" fill="#93a4cf" text-anchor="middle" >Codebases in 3D</text><text x="555" y="150" font-size="13" fill="#7aa2ff" text-anchor="middle" >Nov 2026</text><circle cx="555" cy="196" r="25" fill="#070b16" stroke="#4b8bbe"/><rect x="540" y="181" width="30" height="30" rx="7" fill="#4b8bbe" fill-opacity=".2" stroke="#4b8bbe"/><text x="555.0" y="200.0" font-size="12" fill="#f1f5ff" text-anchor="middle" font-weight="700">PY</text><text x="555" y="250" font-size="17" fill="#f1f5ff" text-anchor="middle" >CareQueue</text><text x="555" y="273" font-size="13" fill="#93a4cf" text-anchor="middle" >Kubernetes and CI/CD</text><text x="765" y="150" font-size="13" fill="#7aa2ff" text-anchor="middle" >Dec 2026</text><circle cx="765" cy="196" r="25" fill="#070b16" stroke="#3178c6"/><rect x="750" y="181" width="30" height="30" rx="7" fill="#3178c6" fill-opacity=".2" stroke="#3178c6"/><text x="765.0" y="200.0" font-size="12" fill="#f1f5ff" text-anchor="middle" font-weight="700">TS</text><text x="765" y="250" font-size="17" fill="#f1f5ff" text-anchor="middle" >HealthGuard</text><text x="765" y="273" font-size="13" fill="#93a4cf" text-anchor="middle" >Checks health ads</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 444" width="900" height="444" role="img" aria-label="Projects: HealthGuard, health-ad checker; Repo City, code as a 3D city, team; CareQueue, hospital queue; Team Members, MERN app">
+<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace}
+.spin{animation:spin 40s linear infinite}.back{animation:spin 60s linear infinite reverse}
+.flow{stroke-dasharray:5 9;animation:flow 3s linear infinite}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+.scan{animation:scan 7s ease-in-out infinite}
+.in{animation:in .6s ease-out backwards}
+.grow{animation:grow 1.2s ease-out backwards}
+.spin,.back,.grow{transform-box:fill-box;transform-origin:center}.grow{transform-origin:left}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes flow{to{stroke-dashoffset:-56}}
+@keyframes pulse{50%{opacity:.4}}
+@keyframes scan{50%{transform:translateY(270px)}}
+@keyframes in{from{opacity:0;transform:translateX(-10px)}}
+@keyframes grow{from{transform:scaleX(0)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#6b8cff" stroke-opacity=".07"/></pattern>
+<radialGradient id="glow"><stop stop-color="#2f6bff" stop-opacity=".32"/><stop offset="1" stop-color="#2f6bff" stop-opacity="0"/></radialGradient>
+<linearGradient id="aurora" gradientUnits="userSpaceOnUse" x1="36" y1="0" x2="864" y2="0"><stop stop-color="#5eead4"/><stop offset=".5" stop-color="#7aa2ff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="898" height="442" rx="22" fill="#070b16" stroke="#27345e"/>
+<rect x="1" y="1" width="898" height="442" rx="22" fill="url(#grid)"/>
+<text x="36" y="44" font-size="12" fill="#93a4cf" text-anchor="start" letter-spacing="2.5">PROJECT CONSTELLATION</text><text x="36" y="78" font-size="25" fill="#f1f5ff" text-anchor="start" >A small universe of work</text><line x1="36" y1="104" x2="864" y2="104" stroke="#27345e" class="flow"/><path class="flow" d="M450 210Q305.0 220 160 190" fill="none" stroke="#7aa2ff" stroke-opacity=".6"/><path class="flow" d="M450 210Q595.0 200 740 170" fill="none" stroke="#7aa2ff" stroke-opacity=".6"/><path class="flow" d="M450 210Q575.0 360 700 330" fill="none" stroke="#7aa2ff" stroke-opacity=".6"/><circle cx="450" cy="210" r="56" fill="#070b16"/><circle cx="450" cy="210" r="56" fill="#3178c6" fill-opacity=".22" stroke="#3178c6"/><circle class="spin" cx="450" cy="210" r="66" fill="none" stroke="#7aa2ff" stroke-opacity=".5" stroke-dasharray="16 11"/><rect x="435" y="195" width="30" height="30" rx="7" fill="#3178c6" fill-opacity=".2" stroke="#3178c6"/><text x="450.0" y="214.0" font-size="12" fill="#f1f5ff" text-anchor="middle" font-weight="700">TS</text><text x="450" y="300" font-size="17" fill="#f1f5ff" text-anchor="middle" >HealthGuard</text><text x="450" y="320" font-size="12.5" fill="#93a4cf" text-anchor="middle" >TypeScript · health-ad checker</text><circle cx="160" cy="190" r="34" fill="#070b16"/><circle cx="160" cy="190" r="34" fill="#3178c6" fill-opacity=".22" stroke="#3178c6"/><circle class="back" cx="160" cy="190" r="44" fill="none" stroke="#7aa2ff" stroke-opacity=".5" stroke-dasharray="16 11"/><rect x="145" y="175" width="30" height="30" rx="7" fill="#3178c6" fill-opacity=".2" stroke="#3178c6"/><text x="160.0" y="194.0" font-size="12" fill="#f1f5ff" text-anchor="middle" font-weight="700">TS</text><text x="160" y="258" font-size="17" fill="#f1f5ff" text-anchor="middle" >Repo City</text><text x="160" y="278" font-size="12.5" fill="#93a4cf" text-anchor="middle" >TypeScript · code as a 3D city, team</text><circle cx="740" cy="170" r="34" fill="#070b16"/><circle cx="740" cy="170" r="34" fill="#4b8bbe" fill-opacity=".22" stroke="#4b8bbe"/><circle class="spin" cx="740" cy="170" r="44" fill="none" stroke="#7aa2ff" stroke-opacity=".5" stroke-dasharray="16 11"/><rect x="725" y="155" width="30" height="30" rx="7" fill="#4b8bbe" fill-opacity=".2" stroke="#4b8bbe"/><text x="740.0" y="174.0" font-size="12" fill="#f1f5ff" text-anchor="middle" font-weight="700">PY</text><text x="740" y="238" font-size="17" fill="#f1f5ff" text-anchor="middle" >CareQueue</text><text x="740" y="258" font-size="12.5" fill="#93a4cf" text-anchor="middle" >Python · hospital queue</text><circle cx="700" cy="330" r="30" fill="#070b16"/><circle cx="700" cy="330" r="30" fill="#f1e05a" fill-opacity=".22" stroke="#f1e05a"/><circle class="back" cx="700" cy="330" r="40" fill="none" stroke="#7aa2ff" stroke-opacity=".5" stroke-dasharray="16 11"/><rect x="685" y="315" width="30" height="30" rx="7" fill="#f1e05a" fill-opacity=".2" stroke="#f1e05a"/><text x="700.0" y="334.0" font-size="12" fill="#f1f5ff" text-anchor="middle" font-weight="700">JS</text><text x="700" y="394" font-size="17" fill="#f1f5ff" text-anchor="middle" >Team Members</text><text x="700" y="414" font-size="12.5" fill="#93a4cf" text-anchor="middle" >JavaScript · MERN app</text>
+</svg>
