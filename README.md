@@ -22,16 +22,16 @@ I build machine learning into web apps, from the model and API to the interface 
 
 **Focus:** `Python` · `PyTorch` · `TensorFlow`
 
-<sub>Lately: a checker that flags suspicious claims in health ads, in English, Hindi and Hinglish.</sub>
+<sub>Lately: a brain MRI classifier that shows which part of the scan it relied on.</sub>
 
 </td>
 <td width="38%" valign="top">
 
-`NOW BUILDING`
+`LATEST BUILD`
 
-**[HealthGuard](https://github.com/akshayykrjhaa/HealthGuard)**<br />
-Next.js · TypeScript<br />
-Tesseract · openFDA
+**[NeuroLens](https://github.com/akshayykrjhaa/neurolens)**<br />
+Brain tumor detection from MRI<br />
+TensorFlow · FastAPI · Next.js
 
 </td>
 </tr>
@@ -41,7 +41,7 @@ Tesseract · openFDA
 
 ## What moves the work
 
-<img src="./assets/focus.svg" width="100%" alt="Current focus: machine learning, delivery pipelines, and full-stack products" />
+<img src="./assets/focus.svg" width="100%" alt="Current focus: medical imaging, delivery pipelines, and full-stack products" />
 
 <div align="center">✦ ───────────────────────────── ✦</div>
 
@@ -59,13 +59,32 @@ Tesseract · openFDA
 
 ## Built, shipped, shared
 
-<img src="./assets/projects.svg" width="100%" alt="Project constellation: HealthGuard, Repo City, CareQueue and Team Members" />
+<img src="./assets/projects.svg" width="100%" alt="Project constellation: NeuroLens at the centre, with Volatility Desk, HealthGuard, Repo City, CareQueue and Team Members" />
 
 <img src="./assets/timeline.svg" width="100%" alt="Project timeline from April to December 2026" />
 
+### [NeuroLens](https://github.com/akshayykrjhaa/neurolens)
+
+Upload a brain MRI slice. NeuroLens says which of four classes it resembles, how confident it is, and which part of the image it relied on.
+
+- **80.8% accuracy** on 229 test scans the model never trained on, with an average AUC of 0.958
+- Grad-CAM heatmaps, and a flag for human review when confidence is below 80%
+- Fine-tuned VGG16 in TensorFlow, a FastAPI service and a Next.js website
+
+<sub>A student project for learning. Not a medical device.</sub>
+
 <table>
 <tr>
-<td width="25%" valign="top">
+<td width="33%" valign="top">
+
+**[Volatility Desk](https://github.com/akshayykrjhaa/volatility-desk)**
+
+Forecasts how much stocks and crypto may move, and shows how often it was right.
+
+<sub>Python · FastAPI · Next.js</sub>
+
+</td>
+<td width="33%" valign="top">
 
 **[HealthGuard](https://github.com/akshayykrjhaa/HealthGuard)**
 
@@ -74,7 +93,7 @@ Checks health ads for claims that regulators list as signs of fraud.
 <sub>TypeScript · Next.js</sub>
 
 </td>
-<td width="25%" valign="top">
+<td width="33%" valign="top">
 
 **[Repo City](https://github.com/akshayykrjhaa/dies-primus)**
 
@@ -83,7 +102,9 @@ Turns a GitHub repo into a 3D city you can walk through. Team project.
 <sub>TypeScript · Python</sub>
 
 </td>
-<td width="25%" valign="top">
+</tr>
+<tr>
+<td width="33%" valign="top">
 
 **[CareQueue](https://github.com/akshayykrjhaa/carequeue)**
 
@@ -92,13 +113,22 @@ Hospital queue app with security scans and blue-green releases.
 <sub>Python · Kubernetes · Jenkins</sub>
 
 </td>
-<td width="25%" valign="top">
+<td width="33%" valign="top">
 
 **[Team Members](https://github.com/akshayykrjhaa/Full-stack-dev)**
 
 Manages student team profiles and photos.
 
 <sub>JavaScript · MERN</sub>
+
+</td>
+<td width="33%" valign="top">
+
+**[ShopEase](https://github.com/akshayykrjhaa/shopease-cloudnative)**
+
+Small Python app, built and pushed as a Docker image by CI.
+
+<sub>Python · Docker · GitHub Actions</sub>
 
 </td>
 </tr>
@@ -120,6 +150,6 @@ Manages student team profiles and photos.
 
 Have an idea, or found a bug in one of my projects? Open an issue on the repo.
 
-[GitHub](https://github.com/akshayykrjhaa) · [HealthGuard](https://github.com/akshayykrjhaa/HealthGuard) · [CareQueue](https://github.com/akshayykrjhaa/carequeue)
+[GitHub](https://github.com/akshayykrjhaa) · [NeuroLens](https://github.com/akshayykrjhaa/neurolens) · [HealthGuard](https://github.com/akshayykrjhaa/HealthGuard)
 
 </div>
