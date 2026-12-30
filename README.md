@@ -97,7 +97,7 @@ Checks health ads for claims that regulators list as signs of fraud.
 
 **[Repo City](https://github.com/akshayykrjhaa/dies-primus)**
 
-Turns a GitHub repo into a 3D city you can walk through. Team project.
+Turns a GitHub repo into a 3D city you can walk through.
 
 <sub>TypeScript · Python</sub>
 
