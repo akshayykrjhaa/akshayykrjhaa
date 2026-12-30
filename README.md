@@ -59,9 +59,9 @@ TensorFlow · FastAPI · Next.js
 
 ## Built, shipped, shared
 
-<img src="./assets/projects.svg" width="100%" alt="Project constellation: NeuroLens at the centre, with Volatility Desk, HealthGuard, Repo City, CareQueue and Team Members" />
+<img src="./assets/projects.svg" width="100%" alt="Project constellation: NeuroLens at the centre, with Volatility Desk, HealthGuard, Repo City and CareQueue" />
 
-<img src="./assets/timeline.svg" width="100%" alt="Project timeline from April to December 2026" />
+<img src="./assets/timeline.svg" width="100%" alt="Project timeline from August to December 2026" />
 
 ### [NeuroLens](https://github.com/akshayykrjhaa/neurolens)
 
@@ -111,15 +111,6 @@ Turns a GitHub repo into a 3D city you can walk through. Team project.
 Hospital queue app with security scans and blue-green releases.
 
 <sub>Python · Kubernetes · Jenkins</sub>
-
-</td>
-<td width="33%" valign="top">
-
-**[Team Members](https://github.com/akshayykrjhaa/Full-stack-dev)**
-
-Manages student team profiles and photos.
-
-<sub>JavaScript · MERN</sub>
 
 </td>
 <td width="33%" valign="top">
